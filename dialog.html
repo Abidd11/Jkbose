@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Student Reviews</title>
+    <title>Join WhatsApp Channel</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
         
@@ -22,56 +22,56 @@
             align-items: center;
             background: transparent;
             font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
-            padding: 16px;
+            padding: 12px;
             overflow: hidden;
         }
 
-        /* Asymmetric Bubble Design Framework */
+        /* Compact Bubble Design */
         .dialog {
-            max-width: 330px;
+            max-width: 276px;
             width: 100%;
             background: #ffffff;
-            border-radius: 38px 38px 10px 38px;
-            padding: 26px 20px 18px 20px;
+            border-radius: 28px 28px 8px 28px;
+            padding: 20px 15px 14px 15px;
             position: relative;
-            box-shadow: 0 28px 65px -12px rgba(79, 70, 229, 0.25);
-            border: 3.5px solid #4F46E5;
+            box-shadow: 0 20px 45px -10px rgba(79, 70, 229, 0.24);
+            border: 3px solid #4F46E5;
             text-align: center;
             transform-origin: bottom left;
-            animation: popIn 0.55s cubic-bezier(0.34, 1.76, 0.64, 1) forwards;
-            transition: transform 0.25s ease, opacity 0.25s ease;
+            animation: popIn 0.5s cubic-bezier(0.34, 1.76, 0.64, 1) forwards;
+            transition: transform 0.22s ease, opacity 0.22s ease;
         }
 
         @keyframes popIn {
-            0% { transform: scale(0.55) rotate(-6deg); opacity: 0; }
+            0% { transform: scale(0.6) rotate(-5deg); opacity: 0; }
             100% { transform: scale(1) rotate(0deg); opacity: 1; }
         }
 
         .dialog.exit-animation {
-            animation: popOut 0.28s cubic-bezier(0.36, -0.07, 0.57, -0.2) forwards;
+            animation: popOut 0.24s cubic-bezier(0.36, -0.07, 0.57, -0.2) forwards;
         }
 
         @keyframes popOut {
             0% { transform: scale(1); opacity: 1; }
-            100% { transform: scale(0.72) translateY(26px); opacity: 0; }
+            100% { transform: scale(0.75) translateY(20px); opacity: 0; }
         }
 
-        /* Mascot Container */
+        /* Compact Mascot Container */
         .avatar-container {
-            width: 82px;
-            height: 82px;
-            margin: -56px auto 12px;
+            width: 62px;
+            height: 62px;
+            margin: -44px auto 8px;
             position: relative;
-            background: linear-gradient(135deg, #4F46E5, #7C3AED);
-            border-radius: 28px;
-            padding: 4px;
-            box-shadow: 0 12px 24px -6px rgba(79, 70, 229, 0.42);
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            border-radius: 22px;
+            padding: 3px;
+            box-shadow: 0 10px 18px -6px rgba(37, 211, 102, 0.4);
             animation: gentleSwing 4s ease-in-out infinite;
         }
 
         @keyframes gentleSwing {
             0%, 100% { transform: translateY(0) rotate(-3deg); }
-            50% { transform: translateY(-4px) rotate(3deg); }
+            50% { transform: translateY(-3px) rotate(3deg); }
         }
 
         .teddy-bear {
@@ -79,165 +79,137 @@
             height: 100%;
             object-fit: contain;
             background: #ffffff;
-            border-radius: 24px;
+            border-radius: 19px;
         }
 
-        /* Top Rating Pill */
+        /* Top Pill */
         .top-meta {
             display: flex;
             align-items: center;
             justify-content: center;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
 
-        .stars-pill {
-            font-size: 11px;
+        .status-pill {
+            font-size: 10px;
             font-weight: 800;
-            color: #B45309;
-            background: #FEF3C7;
-            padding: 5px 12px;
+            color: #15803D;
+            background: #DCFCE7;
+            padding: 4px 10px;
             border-radius: 999px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
         }
 
-        /* Review Card */
-        .review-canvas {
+        .live-dot {
+            width: 6px;
+            height: 6px;
+            background: #16A34A;
+            border-radius: 50%;
+            animation: pulseDot 1.5s infinite;
+        }
+
+        @keyframes pulseDot {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.35); opacity: 0.65; }
+        }
+
+        /* Compact Notice Card */
+        .notice-canvas {
             background: linear-gradient(180deg, #F8FAFC 0%, #F1F5F9 100%);
-            border-radius: 24px;
-            padding: 16px;
-            margin-bottom: 14px;
+            border-radius: 18px;
+            padding: 12px;
+            margin-bottom: 11px;
             border: 1.5px solid #E2E8F0;
-            text-align: left;
-            transition: opacity 0.2s ease, transform 0.2s ease;
+            text-align: center;
         }
 
-        .review-canvas.fade-swap {
-            opacity: 0.35;
-            transform: scale(0.98);
-        }
-
-        .reviewer-row {
-            display: flex;
-            align-items: center;
-            margin-bottom: 10px;
-        }
-
-        .reviewer-info {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .reviewer-badge {
-            width: 36px;
-            height: 36px;
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 13px;
-            font-weight: 800;
-            color: #ffffff;
-            flex-shrink: 0;
-        }
-
-        .badge-girl {
-            background: linear-gradient(135deg, #EC4899, #8B5CF6);
-        }
-
-        .badge-boy {
-            background: linear-gradient(135deg, #2563EB, #4F46E5);
-        }
-
-        .reviewer-name {
-            font-size: 14px;
+        .notice-title {
+            font-size: 13.5px;
             font-weight: 800;
             color: #0F172A;
-            line-height: 1.2;
+            margin-bottom: 6px;
         }
 
-        .reviewer-class {
-            font-size: 11px;
-            font-weight: 600;
-            color: #64748B;
-            margin-top: 2px;
-        }
-
-        .review-text {
-            font-size: 13px;
-            color: #1E293B;
-            line-height: 1.55;
+        .notice-text {
+            font-size: 11.5px;
+            color: #334155;
+            line-height: 1.45;
             font-weight: 600;
             background: #ffffff;
-            padding: 12px;
-            border-radius: 16px;
+            padding: 9px 10px;
+            border-radius: 12px;
             border: 1px dashed #CBD5E1;
         }
 
-        .review-footer {
-            margin-top: 9px;
+        .perk-list {
+            margin-top: 8px;
             display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 11px;
-            color: #64748B;
+            flex-direction: column;
+            gap: 5px;
+            text-align: left;
+        }
+
+        .perk-item {
+            font-size: 10.8px;
             font-weight: 700;
-            padding: 0 2px;
+            color: #1E293B;
+            background: #EEF2FF;
+            padding: 5px 8px;
+            border-radius: 9px;
         }
 
-        .verified-badge {
-            color: #059669;
-        }
-
-        /* Buttons Row */
+        /* Compact Buttons Row */
         .btn-group {
             display: flex;
-            gap: 10px;
+            gap: 8px;
         }
 
-        .next-btn {
-            background: #EEF2FF;
-            color: #4F46E5;
-            padding: 14px 14px;
-            border-radius: 18px;
-            border: 1.5px solid #C7D2FE;
-            font-size: 13px;
+        .close-btn {
+            background: #F1F5F9;
+            color: #475569;
+            padding: 11px 10px;
+            border-radius: 14px;
+            border: 1.5px solid #CBD5E1;
+            font-size: 11.5px;
             font-weight: 800;
             cursor: pointer;
             transition: transform 0.12s ease, background-color 0.15s ease;
-            flex: 1;
+            flex: 0.8;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 6px;
         }
 
-        .next-btn:active {
+        .close-btn:active {
             transform: scale(0.96);
-            background: #E0E7FF;
+            background: #E2E8F0;
         }
 
-        .action-btn {
-            background: #0F172A;
+        .join-btn {
+            background: linear-gradient(135deg, #25D366, #16A34A);
             color: #ffffff;
-            padding: 14px 16px;
-            border-radius: 18px;
+            padding: 11px 12px;
+            border-radius: 14px;
             border: none;
-            font-size: 13.5px;
+            font-size: 12px;
             font-weight: 800;
-            flex: 1.15;
+            flex: 1.35;
+            text-decoration: none;
             cursor: pointer;
-            letter-spacing: 0.2px;
-            box-shadow: 0 10px 22px -6px rgba(15, 23, 42, 0.35);
-            transition: transform 0.12s ease, background-color 0.15s ease;
+            letter-spacing: 0.15px;
+            box-shadow: 0 8px 18px -6px rgba(22, 163, 74, 0.42);
+            transition: transform 0.12s ease, filter 0.15s ease;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 6px;
+            gap: 5px;
         }
 
-        .action-btn:active {
+        .join-btn:active {
             transform: scale(0.96);
-            background: #1E293B;
+            filter: brightness(0.95);
         }
     </style>
 </head>
@@ -250,117 +222,44 @@
 
         <!-- Header -->
         <div class="top-meta">
-            <span class="stars-pill">★ Student Reviews</span>
+            <span class="status-pill">
+                <span class="live-dot"></span>
+                Fast Updates Active
+            </span>
         </div>
 
-        <!-- Review Canvas -->
-        <div class="review-canvas" id="reviewCanvas">
-            <div class="reviewer-row">
-                <div class="reviewer-info">
-                    <div class="reviewer-badge badge-girl" id="reviewerAvatar">A</div>
-                    <div>
-                        <div class="reviewer-name" id="reviewerName">Areeba Mir</div>
-                        <div class="reviewer-class" id="reviewerInfo">Class 12th • Srinagar</div>
-                    </div>
-                </div>
+        <!-- Notice Canvas -->
+        <div class="notice-canvas">
+            <div class="notice-title">Join WhatsApp Channel</div>
+            <div class="notice-text">
+                Get instant alerts and updates directly on WhatsApp.
             </div>
 
-            <div class="review-text" id="reviewText">
-                "Loading student review..."
-            </div>
-
-            <div class="review-footer">
-                <span class="verified-badge">✓ Student Feedback</span>
-                <span id="reviewRating">★★★★★ 5.0</span>
+            <div class="perk-list">
+                <div class="perk-item">⚡ Fast exam & date sheet alerts</div>
+                <div class="perk-item">📌 Important notices first</div>
             </div>
         </div>
 
         <!-- Controls -->
         <div class="btn-group">
-            <button type="button" class="next-btn" onclick="displayRandomReview()">
-                <span>↻</span> Next Review
+            <button type="button" class="close-btn" onclick="handleClose()">
+                Later
             </button>
-            <button type="button" class="action-btn" onclick="handleClose()">
-                <span>✨</span> Got It
-            </button>
+            <a href="https://whatsapp.com/channel/0029VajKhZ0JENy2l6mBt817" target="_blank" rel="noopener noreferrer" class="join-btn">
+                <span>💬</span> Join Now
+            </a>
         </div>
     </div>
 
     <script>
-        const studentReviews = [
-            // Girls
-            { name: "Areeba Mir", gender: "girl", classInfo: "Class 12th • Srinagar", rating: "★★★★★ 5.0", text: "Checking exam dates and updates is so quick and stress-free now. Very clean and helpful app!" },
-            { name: "Mehak Sharma", gender: "girl", classInfo: "Class 10th • Jammu", rating: "★★★★★ 5.0", text: "Super easy to use during exam days. I can check my schedule in seconds without searching everywhere." },
-            { name: "Zoya Bhat", gender: "girl", classInfo: "Class 11th • Anantnag", rating: "★★★★☆ 4.8", text: "Really neat interface and fast updates for students. Saves a lot of time before exams." },
-            { name: "Simran Kour", gender: "girl", classInfo: "Class 12th • Samba", rating: "★★★★★ 5.0", text: "One of the most useful apps for board students. Everything looks organized and easy to read." },
-            { name: "Hooria Dar", gender: "girl", classInfo: "Class 10th • Baramulla", rating: "★★★★★ 5.0", text: "Love how simple and distraction-free this app is. Great help for keeping track of papers." },
-            { name: "Sana Lone", gender: "girl", classInfo: "Class 12th • Pulwama", rating: "★★★★★ 5.0", text: "Bahut hi helpful app hai students ke liye. Exam updates ek jagah mil jaate hain, tension kam hoti hai!" },
-            { name: "Riya Verma", gender: "girl", classInfo: "Class 11th • Udhampur", rating: "★★★★★ 5.0", text: "App ka design kaafi pyaara aur simple hai. Class aur exam details easily check ho jaati hain." },
-            { name: "Iqra Sofi", gender: "girl", classInfo: "Class 10th • Budgam", rating: "★★★★☆ 4.9", text: "Exam time mein yeh app kaafi kaam aata hai. Fast hai aur faltu confusion bilkul nahi hai." },
-            { name: "Neha Dogra", gender: "girl", classInfo: "Class 12th • Kathua", rating: "★★★★★ 5.0", text: "Sach mein bohot badhiya app banaya hai. Har student ke phone mein hona chahiye." },
-            { name: "Bisma Jan", gender: "girl", classInfo: "Class 11th • Kupwara", rating: "★★★★★ 5.0", text: "Mera exam schedule check karna ab bohot aasan ho gaya hai. Thank you so much!" },
-
-            // Boys
-            { name: "Danish Ahmad", gender: "boy", classInfo: "Class 12th • Srinagar", rating: "★★★★★ 5.0", text: "Smooth performance and super helpful for exam updates. Makes daily revision planning much easier." },
-            { name: "Rohan Raina", gender: "boy", classInfo: "Class 10th • Jammu", rating: "★★★★★ 5.0", text: "Clean layout and instant access to exam info. Definitely a must-have app for students." },
-            { name: "Adnan Malik", gender: "boy", classInfo: "Class 11th • Sopore", rating: "★★★★☆ 4.8", text: "Very handy app during board and bi-annual exams. Simple, fast, and straight to the point." },
-            { name: "Vansh Gupta", gender: "boy", classInfo: "Class 12th • Rajouri", rating: "★★★★★ 5.0", text: "Great job on the UI and speed. Checking subject schedules takes almost no effort at all." },
-            { name: "Faizan Sheikh", gender: "boy", classInfo: "Class 10th • Shopian", rating: "★★★★★ 5.0", text: "Reliable and easy to navigate even on slower connections. Very supportive app for students." },
-            { name: "Umar Farooq", gender: "boy", classInfo: "Class 12th • Ganderbal", rating: "★★★★★ 5.0", text: "Bhai yeh app exam ke time bohot kaam aata hai. Sab kuch clearly dikhta hai aur load bhi jaldi hota hai." },
-            { name: "Aryan Sharma", gender: "boy", classInfo: "Class 11th • Reasi", rating: "★★★★★ 5.0", text: "Bahut mast app hai! Pehle alag alag jagah dhundhna padta tha, ab yahan aaram se check kar leta hoon." },
-            { name: "Bilal Wani", gender: "boy", classInfo: "Class 10th • Kulgam", rating: "★★★★☆ 4.9", text: "Students ke liye kaafi acha initiative hai. Interface clean hai aur use karna bilkul aasan hai." },
-            { name: "Karan Thakur", gender: "boy", classInfo: "Class 12th • Ramban", rating: "★★★★★ 5.0", text: "Dil se acha laga yeh app use karke. Exam dates aur details dekhna ab kaafi easy ho gaya hai." },
-            { name: "Saqib Rather", gender: "boy", classInfo: "Class 11th • Bandipora", rating: "★★★★★ 5.0", text: "Bahut hi useful app hai students ke liye. Keep updating like this, bohot help milti hai!" }
-        ];
-
-        let lastIndex = -1;
-
-        function getInitials(fullName) {
-            const parts = fullName.trim().split(/\s+/);
-            return parts.length >= 2
-                ? (parts[0][0] + parts[1][0]).toUpperCase()
-                : parts[0][0].toUpperCase();
-        }
-
-        function displayRandomReview() {
-            const canvas = document.getElementById('reviewCanvas');
-            canvas.classList.add('fade-swap');
-
-            let randomIndex = Math.floor(Math.random() * studentReviews.length);
-            if (studentReviews.length > 1) {
-                while (randomIndex === lastIndex) {
-                    randomIndex = Math.floor(Math.random() * studentReviews.length);
-                }
-            }
-            lastIndex = randomIndex;
-
-            const item = studentReviews[randomIndex];
-
-            setTimeout(() => {
-                const avatar = document.getElementById('reviewerAvatar');
-                avatar.innerText = getInitials(item.name);
-                avatar.className = `reviewer-badge ${item.gender === 'girl' ? 'badge-girl' : 'badge-boy'}`;
-
-                document.getElementById('reviewerName').innerText = item.name;
-                document.getElementById('reviewerInfo').innerText = item.classInfo;
-                document.getElementById('reviewText').innerText = `"${item.text}"`;
-                document.getElementById('reviewRating').innerText = item.rating;
-
-                canvas.classList.remove('fade-swap');
-            }, 110);
-        }
-
         function handleClose() {
             const dialog = document.getElementById('dialog');
             dialog.classList.add('exit-animation');
             setTimeout(() => {
                 dialog.style.display = 'none';
-            }, 280);
+            }, 240);
         }
-
-        window.onload = function() {
-            displayRandomReview();
-        };
     </script>
 </body>
 </html>
